@@ -6,6 +6,7 @@
     "trustpub_only": true,
     "crates": [
         "astral-yaml",
-        "astral-yaml-serde"
+        "astral-yaml-serde",
+        "yamlchk"
     ]
 }
