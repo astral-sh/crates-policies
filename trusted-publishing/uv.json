@@ -76,6 +76,7 @@
     "uv-scripts",
     "uv-settings",
     "uv-shell",
+    "uv-sigstore",
     "uv-small-str",
     "uv-state",
     "uv-static",
