@@ -74,6 +74,7 @@
     "uv-resolver",
     "uv-resolver-types",
     "uv-scripts",
+    "uv-secret",
     "uv-settings",
     "uv-shell",
     "uv-small-str",
